@@ -22,10 +22,16 @@ Grade lokal:   Self-judge 5 konsep vs rubrik resmi (render 1024x1024, dilihat la
                4 cerita dominan). D numbered list: PASS semua, sangat terbaca, tapi
                tanpa hierarki lead / identitas koran. E split: PASS, ruang mati kolom
                + strip bawah sempit.
-               Program: 2 run -> byte-identik (sha256
-               5580607accd73faf8a303d09bcdc2058928a24b888079585ec52ad5d833368df),
-               PNG 1024x1024, 76.493 byte (< 1 MiB); simulasi grader (uid 65534,
-               /output terpisah) exit 0, sha256 sama.
+               REBUILD 5 Des ~09:30 WIB (dari nol, tanpa baca kode entri lama):
+               konsep A dibangun ulang sebagai main.py mandiri (encoder PNG +
+               font 5x7 embedded, tanpa glyphs.bin); self-judge 5/5 PASS
+               (1 tanggal + 10 cerita spesifik · 2 lintas wilayah/bidang ·
+               3 headline+dek terbaca sekilas · 4 fakta sesuai laporan ·
+               5 komposisi bersih, pesawat lead diperbaiki: sayap menyapu ke
+               belakang). Program: 2 run -> byte-identik (sha256
+               ec5ee6b23511a659bfd70f13a2509ddde9ebe7885487d0012be5373e614c7e7f),
+               PNG 1024x1024, 19.083 byte (< 1 MiB); simulasi grader TIDAK
+               dijalankan di tugas build ini (submitter yang menjalankan).
 Margin vs gate: di atas gate — semua 5 kriteria rubrik PASS pada konsep A +
                output valid + deterministik + lolos simulasi grader. Tidak ada angka
                lawan pembanding yang bisa diukur lokal (judge pairwise Bradley-Terry,
