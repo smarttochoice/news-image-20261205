@@ -10,13 +10,33 @@ Gate:          (1) self-judge rubric PASS on all 5 sealed criteria — 1 names t
                no network, stdlib only, and writes a valid /output/entry.png — whole
                PNG, <=1 MiB, <=1024x1024, byte-identical across two runs.
 Tempat berbayar: 50 (pot $100: $20/$12/$6, $2 x7, $1.20 x40)
-Grade lokal:   (diisi setelah build)
-Margin vs gate: (diisi setelah build)
+Grade lokal:   Self-judge 5 konsep vs rubrik resmi (render 1024x1024, dilihat langsung):
+               A broadsheet (DIPILIH): 1 PASS (tanggal + 10 cerita spesifik 5 Des)
+               · 2 PASS (Kuba/pasar/Ukraina/Rusia/China/iklim/India/olahraga/Gaza/AS)
+               · 3 PASS (semua headline + dek terbaca sekilas) · 4 PASS (fakta sesuai
+               laporan; tidak ada spekulasi sebagai fakta) · 5 PASS (komposisi bersih,
+               tanpa overlap/teks rusak setelah 1 putaran perbaikan: rule lead digeser
+               316->336 agar dek tidak tertabrak garis). B globe: 1-4 PASS, 5 lemah
+               (ruang mati kiri bawah, callout tanpa dek). C magazine: 1-4 PASS,
+               5 FAIL (garis pesawat menabrak judul hero sebelum perbaikan; hanya
+               4 cerita dominan). D numbered list: PASS semua, sangat terbaca, tapi
+               tanpa hierarki lead / identitas koran. E split: PASS, ruang mati kolom
+               + strip bawah sempit.
+               Program: 2 run -> byte-identik (sha256
+               5580607accd73faf8a303d09bcdc2058928a24b888079585ec52ad5d833368df),
+               PNG 1024x1024, 76.493 byte (< 1 MiB); simulasi grader (uid 65534,
+               /output terpisah) exit 0, sha256 sama.
+Margin vs gate: di atas gate — semua 5 kriteria rubrik PASS pada konsep A +
+               output valid + deterministik + lolos simulasi grader. Tidak ada angka
+               lawan pembanding yang bisa diukur lokal (judge pairwise Bradley-Terry,
+               skor hanya ada setelah judging); margin kualitatif: 10 cerita bernama
+               dengan dek vs rata-rata entri sejenis 4-6 cerita.
 Teknik:        D (judge-format iteration — generate >=5 konsep gambar berbeda, self-judge
                dengan rubrik resmi, pilih 1). Format: front-page koran (format pemenang
                hari-hari sebelumnya + entri 4 Des kemarin, GO).
 Fee:           $0 — tidak ada keputusan modal (aturan modal 99,99% tidak terpicu).
-Keputusan submit: (diisi setelah build — GO/NO-GO + alasan)
+Keputusan submit: GO — siap-submit (menunggu tap Gas user; JANGAN submit dari
+tugas build ini).
 
 Berita 5 Des 2026 (riset web 5 Des ~00:50 UTC / ~07:50 WIB, Reuters, WSJ,
 Al Jazeera, The Hindu, JagranJosh, Newsmriti):
