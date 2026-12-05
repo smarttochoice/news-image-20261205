@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261205/smarttochoice/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/smarttochoice/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-A program that draws one front-page newspaper image summing up the world news of Saturday 5 December 2026: a mystery plane drops leaflets over Havana and Cuba scrambles a jet, Bitcoin falls below $50,000, Russian strikes kill 25 in Kyiv and damage the German embassy, a fire at the Sarov nuclear centre kills five, Kim Jong Un ends his first state visit to China — plus the supersized El Niño running into 2027, India's rate hike to 6%, chess, Gaza's flooded camps and Bolton's six-month sentence. Stdlib-only Python: a self-contained main.py with its own PNG encoder and an embedded 5x7 bitmap font writes /output/entry.png, deterministically, with no network.
+A broadsheet front page of Saturday 5 December 2026: THE WORLD sums up the day's ten biggest stories in one image — the mystery plane scattering leaflets over Havana, Bitcoin sliding below $50,000, Russian strikes on Kyiv, the fire at the Sarov nuclear centre, Kim Jong Un ending his first state visit to China, a super El Nino running into 2027, India's rate rise to 6%, Game 9 drawn at the World Chess Championship, rains flooding Gaza's refugee camps, and Bolton's six-month prison sentence. A single self-contained Python program draws it with an embedded 5x7 bitmap font and writes a 1024x1024 PNG.
 
 ## Run it
 
